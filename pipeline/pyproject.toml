@@ -1,0 +1,13 @@
+[project]
+name = "persona-builder"
+version = "0.1.0"
+description = "Google Workspace 커뮤니케이션 데이터 기반 직원 페르소나 생성기"
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]

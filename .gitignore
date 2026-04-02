@@ -1,0 +1,27 @@
+# ── Python ─────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# ── 대화·원본 데이터 (카카오톡 CSV 등) ─────────────────────
+data/chats/*
+!data/chats/.gitkeep
+
+# ── 분석 산출물 (페르소나 마크다운) ─────────────────────────
+data/personas/*
+!data/personas/.gitkeep
+
+# 생성 대시보드 (페르소나 기반)
+data/dashboard.html
+
+# ── 수집·런타임 DB (메시지 원문 포함) ─────────────────────
+data/*.sqlite
+
+# ── OS / 에디터 ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
